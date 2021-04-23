@@ -1,0 +1,2 @@
+Having had some problems with Ant when developing other programs on NetBeans Platform, and having had a positive experience with the maven Geotools tutorial, I wanted to use maven for CasperGis.
+ Unfortunately it was not possible :( - I choose Ant :)
